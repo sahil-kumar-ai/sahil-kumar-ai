@@ -25,8 +25,8 @@
       <text x="540" y="40" class="title">Active days</text>
       <text x="690" y="40" class="title">Annual output</text>
       
-      <text x="540" y="72" class="metric">101</text>
-      <text x="690" y="72" class="metric">585</text>
+      <text x="540" y="72" class="metric">102</text>
+      <text x="690" y="72" class="metric">634</text>
     </g>
     
         <g class="fade-up" style="--d: 0.1s">
@@ -45,7 +45,7 @@
         </g>
         
         <g class="fade-up" style="--d: 0.16s">
-          <rect x="146" y="122.8" width="24" height="9.2" rx="2" fill="#38BDF8" opacity="0.9" />
+          <rect x="146" y="124.1" width="24" height="7.9" rx="2" fill="#38BDF8" opacity="0.9" />
           <text x="158" y="156" text-anchor="middle" class="label" font-size="11">Mar</text>
         </g>
         
@@ -65,27 +65,27 @@
         </g>
         
         <g class="fade-up" style="--d: 0.24000000000000002s">
-          <rect x="298" y="112.4" width="24" height="19.6" rx="2" fill="#38BDF8" opacity="0.9" />
+          <rect x="298" y="115.1" width="24" height="16.9" rx="2" fill="#38BDF8" opacity="0.9" />
           <text x="310" y="156" text-anchor="middle" class="label" font-size="11">Jul</text>
         </g>
         
         <g class="fade-up" style="--d: 0.26s">
-          <rect x="336" y="115.1" width="24" height="16.9" rx="2" fill="#38BDF8" opacity="0.9" />
+          <rect x="336" y="117.5" width="24" height="14.5" rx="2" fill="#38BDF8" opacity="0.9" />
           <text x="348" y="156" text-anchor="middle" class="label" font-size="11">Aug</text>
         </g>
         
         <g class="fade-up" style="--d: 0.28s">
-          <rect x="374" y="114.7" width="24" height="17.3" rx="2" fill="#38BDF8" opacity="0.9" />
+          <rect x="374" y="117.1" width="24" height="14.9" rx="2" fill="#38BDF8" opacity="0.9" />
           <text x="386" y="156" text-anchor="middle" class="label" font-size="11">Sep</text>
         </g>
         
         <g class="fade-up" style="--d: 0.30000000000000004s">
-          <rect x="412" y="52.0" width="24" height="80.0" rx="2" fill="#38BDF8" opacity="0.9" />
+          <rect x="412" y="63.2" width="24" height="68.8" rx="2" fill="#38BDF8" opacity="0.9" />
           <text x="424" y="156" text-anchor="middle" class="label" font-size="11">Oct</text>
         </g>
         
         <g class="fade-up" style="--d: 0.32s">
-          <rect x="450" y="57.8" width="24" height="74.2" rx="2" fill="#38BDF8" opacity="0.9" />
+          <rect x="450" y="52.0" width="24" height="80.0" rx="2" fill="#38BDF8" opacity="0.9" />
           <text x="462" y="156" text-anchor="middle" class="label" font-size="11">Nov</text>
         </g>
         
